@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sell Product</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header class="sell-header">
+
+        <div class="sell-logo">
+            SellzFast
+        </div>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </header>
+
+    <div class="sell-container">
+
+        <form id="sellForm" enctype="multipart/form-data">
+
+
+        <div class="sell-title">
+
+            <h1>Sell Your Product</h1>
+
+            <p>
+                Reach thousands of buyers by listing your product on SellzFast.
+            </p>
+
+        </div>
+
+        <div class="sell-card">
+
+            <h2>📷 Upload Photos</h2>
+
+            <p>
+                Upload up to 5 high-quality images.
+            </p>
+
+            <div class="image-upload-box">
+
+                <input type="file" id="productImages" name="productImages[]" multiple accept=".jpg,.jpeg,.png,.webp">
+
+                <label for="productImages">
+
+                    <div class="upload-area">
+
+                        <h3>＋</h3>
+
+                        <p>Click to Upload Images</p>
+
+                        <small>Maximum 5 Images</small>
+
+                    </div>
+
+                </label>
+
+            </div>
+
+            <div id="imagePreview">
+
+            </div>
+        </div>
+
+
+
+        <div class="sell-card">
+
+            <h2>📝 Product Details</h2>
+
+            <label>
+
+                Product Title
+
+            </label>
+
+            <input type="text" id="title" name="title" placeholder="Example: iPhone 15 Pro Max">
+
+            <label>
+
+                Category
+
+            </label>
+
+            <select id="category" name="category">
+
+                <option value="">Select Category</option>
+
+                <option>Mobiles</option>
+
+                <option>Laptops</option>
+
+                <option>Cars</option>
+
+                <option>Bikes</option>
+
+                <option>Electronics</option>
+
+                <option>Furniture</option>
+
+                <option>Fashion</option>
+
+                <option>Books</option>
+
+                <option>Beauty</option>
+
+            </select>
+
+            <label>
+
+                Subcategory
+
+            </label>
+
+            <input type="text" id="subcategory" name="subcategory" placeholder="Example: Apple">
+
+            <label>
+
+                Condition
+
+            </label>
+
+            <select id="condition" name="condition">
+
+                <option>New</option>
+
+                <option>Like New</option>
+
+                <option>Good</option>
+
+                <option>Fair</option>
+
+            </select>
+
+            <label>
+
+                Description
+
+            </label>
+
+            <textarea id="description" name="description" rows="6" placeholder="Describe your product..."></textarea>
+
+        </div>
+
+        <div class="sell-card">
+
+            <h2>💰 Pricing</h2>
+
+            <div class="sell-type">
+
+                <label>
+
+                    <input type="radio" name="sellingType" value="fixed" checked>
+
+                    Fixed Price
+
+                </label>
+
+                <label>
+
+                    <input type="radio" name="sellingType" value="auction">
+
+                    Auction
+
+                </label>
+
+            </div>
+
+            <div id="fixedPriceBox">
+
+                <label>
+
+                    Price (₹)
+
+                </label>
+
+                <input type="number" id="price" name="price">
+
+            </div>
+
+            <div id="auctionBox" style="display:none;">
+
+                <label>
+
+                    Starting Bid
+
+                </label>
+
+                <input type="number" id="startingBid" name="startingBid">
+
+                <label>
+
+                    Reserve Price
+
+                </label>
+
+                <input type="number" id="reservePrice" name="reservePrice">
+
+                <label>
+
+                    Auction End Date
+
+                </label>
+
+                <input type="date" id="auctionDate" name="auctionDate">
+
+                <label>
+
+                    Auction End Time
+
+                </label>
+
+                <input type="time" id="auctionTime" name="auctionTime">
+
+            </div>
+
+        </div>
+
+        <div class="sell-card">
+
+            <h2>📍 Location</h2>
+
+            <input type="text" id="location" name="location" placeholder="City, State">
+
+        </div>
+
+        <div class="sell-card">
+
+            <h2>☎ Contact Preference</h2>
+
+            <label>
+
+                <input type="checkbox" id="chat" name="chat" checked>
+
+                Chat
+
+            </label>
+
+            <label>
+
+                <input type="checkbox" id="phoneCheck" name="phoneCheck">
+
+                Phone
+
+            </label>
+
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="+91 XXXXX XXXXX"> 
+
+        </div>
+
+        <div class="publish-section">
+
+            <button type="submit" id="publishBtn" class="publish-btn">
+            
+                🚀 Publish Listing
+            
+            </button>
+
+        </div>
+
+        </form>
+
+    </div>
+
+    <script src="js/sell.js"></script>
+</body>
+
+</html>
